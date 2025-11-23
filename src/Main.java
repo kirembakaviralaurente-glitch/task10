@@ -20,6 +20,9 @@ public class Main {
         System.out.println("2. Patient 0 - mode 'full':");
         a.displayPatient(0, "full");
 
+        System.out.println("\n3. Patient 1 - mode 'name':");
+        a.displayPatient(1, "name");
+
         System.out.println("\n=== MEDICAL INVENTORY MANAGEMENT ===");
 
         b.addItem(new Item(101, "Aspirin", "Medication", 5.99, 50));
