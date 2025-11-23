@@ -31,5 +31,8 @@ public class Main {
 
         System.out.println("\n8. Medical Item 2 - mode 'full':");
         b.displayItem(2, "full");
+
+        System.out.println("\n9. All Medical Items - mode 'minimal':");
+        b.displayAllItems("minimal");
     }
 }
