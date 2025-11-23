@@ -31,5 +31,8 @@ public class Main {
 
         System.out.println("\n2. All Medical Items - mode 'category':");
         b.displayAllItems("category");
+
+        System.out.println("\n11. Low Stock Alert:");
+        b.displayLowStockItems(20);
     }
 }

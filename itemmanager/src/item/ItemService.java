@@ -64,4 +64,18 @@ public class ItemService {
                 break;
         }
     }
+
+    public void displayLowStockItems(int threshold) {
+        System.out.println("=== LOW STOCK ITEMS (below " + threshold + ") ===");
+        boolean found = false;
+        for(Item item : items) {
+            if(item.getQuantity() < threshold) {
+                System.out.println("Item: " + item.getName() + ", Quantity: " + item.getQuantity());
+                found = true;
+            }
+        }
+        if(!found) {
+            System.out.println("No low stock items");
+        }
+    }
 }
