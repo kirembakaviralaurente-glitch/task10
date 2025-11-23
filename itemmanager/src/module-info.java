@@ -1,0 +1,3 @@
+module itemmanager {
+    exports item;
+}
