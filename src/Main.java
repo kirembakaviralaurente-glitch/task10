@@ -28,5 +28,8 @@ public class Main {
 
         System.out.println("\n1. Complete Medical Inventory - mode 'full':");
         b.displayAllItems("full");
+
+        System.out.println("\n8. Medical Item 2 - mode 'full':");
+        b.displayItem(2, "full");
     }
 }
